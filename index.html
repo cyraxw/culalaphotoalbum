@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Culala • Christmas & New Year Album</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <header class="hero">
+    <nav><a class="brand" href="#">CULALA <span>✦</span></a><div class="nav-actions"><a href="#gallery">Photo wall</a><button id="musicToggle" class="music-toggle" type="button" aria-pressed="false">♫ <span>Play music</span></button></div></nav>
+    <div class="hero-copy">
+      <p class="eyebrow">A season to remember</p>
+      <h1>Merry Christmas<br><em>& Happy New Year!</em></h1>
+      <p class="intro">One community. A thousand memories. Share your favorite Culala moments.</p>
+      <a class="cta" href="#share">Add your photo <span>↗</span></a>
+    </div>
+    <div class="sparkle s1">✳</div><div class="sparkle s2">✦</div><div class="ornament"></div>
+    <div class="hero-glow"></div>
+    <div id="snowLayer" class="snow-layer" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <div><p class="eyebrow">The Culala memory book</p><h2>Little moments,<br><em>big memories.</em></h2></div>
+      <p>Upload a photo, add a caption, and be part of our shared holiday album. Sign in so your memories stay connected to you.</p>
+    </section>
+
+    <section id="share" class="share-card">
+      <div class="section-heading"><div><p class="eyebrow">Your turn</p><h2>Add to the album</h2></div><span class="camera">✧</span></div>
+      <div id="setupNotice" class="notice hidden"></div>
+      <div class="auth-row">
+        <input id="email" type="email" placeholder="Your email address" autocomplete="email">
+        <button id="signIn" class="button secondary">Email me a sign-in link</button>
+        <button id="signOut" class="button secondary hidden">Sign out</button>
+      </div>
+      <p id="authStatus" class="hint">Enter your email and we’ll send you a secure sign-in link.</p>
+      <form id="uploadForm">
+        <label class="upload-box" for="photo">
+          <span class="upload-icon">＋</span><strong>Choose a photo</strong>
+          <span id="fileName">JPG, PNG, WEBP or GIF · up to 8 MB</span>
+          <input id="photo" type="file" accept="image/*" required>
+        </label>
+        <input id="caption" maxlength="140" placeholder="Add a caption (e.g. Christmas with family!)">
+        <button id="uploadButton" class="button" type="submit" disabled>Share my memory <span>→</span></button>
+      </form>
+      <p class="privacy">By uploading, you confirm you have permission to share this photo with the Culala community.</p>
+    </section>
+
+    <section id="gallery" class="gallery-section">
+      <div class="section-heading"><div><p class="eyebrow">Shared with love</p><h2>The holiday album</h2></div><span id="photoCount" class="count">0 memories</span></div>
+      <div id="galleryGrid" class="gallery-grid"><div class="empty">Loading the memories…</div></div>
+    </section>
+  </main>
+  <footer><span>Made with ♥ for Culala</span><span>Christmas • New Year • Together</span></footer>
+  <script src="effects.js"></script>\n  <script src="app.js"></script>
+</body></html>
